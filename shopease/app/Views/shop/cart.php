@@ -7,14 +7,14 @@
 <article>
 <h2>Produk pesanan</h2><?php $total=0; foreach ($items as $p): $subtotal=$p['price']*$p['quantity']; $total+=$subtotal; ?>
 <div class="line">
-<div><a href="/product/<?= $p['id'] ?>"><b><?= esc($p['name']) ?></b></a>
+<div><a href="/product/<?= $p['id_product'] ?>"><b><?= esc($p['name']) ?></b></a>
 <p><?= rupiah($p['price']) ?> × <?= $p['quantity'] ?>
 </p>
 </div><b><?= rupiah($subtotal) ?></b><?php if (!$checkout): ?>
 <div class="actions">
-<form method="post" action="/cart/<?= $p['id'] ?>/set"><?= csrf_field() ?><input aria-label="Jumlah" type="number" min="1" max="<?= $p['stock'] ?>" name="quantity" value="<?= $p['quantity'] ?>"><button class="light">Ubah</button>
+<form method="post" action="/cart/<?= $p['id_product'] ?>/set"><?= csrf_field() ?><input aria-label="Jumlah" type="number" min="1" max="<?= $p['stock'] ?>" name="quantity" value="<?= $p['quantity'] ?>"><button class="light">Ubah</button>
 </form>
-<form method="post" action="/cart/<?= $p['id'] ?>/remove"><?= csrf_field() ?><button class="light">Hapus</button>
+<form method="post" action="/cart/<?= $p['id_product'] ?>/remove"><?= csrf_field() ?><button class="light">Hapus</button>
 </form>
 </div><?php endif ?>
 </div><?php endforeach ?>

@@ -1,0 +1,75 @@
+/* ShopEase Admin — HOL Week 12 */
+.admin-sidebar a {
+    display: block;
+    padding: .6rem .85rem;
+    border-radius: .5rem;
+    color: #334155;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.admin-sidebar a:hover {
+    background: #f1f5f9;
+}
+
+.admin-sidebar a.active {
+    background: #0d6efd;
+    color: #fff;
+}
+
+.stat-card {
+    border: 0;
+    border-left: 4px solid var(--bs-primary);
+}
+
+.stat-card .stat-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.thumb {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: .4rem;
+    border: 1px solid #dee2e6;
+    background: #f8f9fa;
+}
+
+.gallery-item {
+    position: relative;
+    width: 150px;
+}
+
+.gallery-item img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: .5rem;
+    border: 2px solid #dee2e6;
+}
+
+.gallery-item.is-primary img {
+    border-color: var(--bs-success);
+}
+
+.gallery-item .badge {
+    position: absolute;
+    top: .35rem;
+    left: .35rem;
+}
+
+.preview-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.preview-grid img {
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+    border-radius: .4rem;
+    border: 2px dashed #adb5bd;
+}

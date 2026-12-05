@@ -13,7 +13,7 @@
 </nav>
 </header>
 <?php if ($staff): ?>
-<aside><strong>ShopEase · <?= esc(ucfirst($role)) ?></strong><?php if ($role==='admin'): ?><a href="/admin/dashboard">Dashboard & laporan</a><a href="/admin/products">Produk</a><a href="/admin/categories">Kategori</a><a href="/admin/customers">Pelanggan</a><?php endif ?><a href="/admin/orders">Pesanan masuk</a>
+<aside><strong>ShopEase · <?= esc(ucfirst($role)) ?></strong><a href="/admin/products">Produk</a><a href="/admin/categories">Kategori</a><?php if ($role==='admin'): ?><a href="/admin/dashboard">Dashboard & laporan</a><a href="/admin/customers">Pelanggan</a><?php endif ?><a href="/admin/orders">Pesanan masuk</a>
 </aside><?php endif ?>
 <main><?php foreach (['error','message'] as $key): if ($msg=session()->getFlashdata($key)): ?>
 <p class="<?= $authPage ? ($key === 'error' ? 'alert alert-danger' : 'alert alert-success') : 'notice' ?>" role="<?= $key === 'error' ? 'alert' : 'status' ?>"><?= esc($msg) ?>
