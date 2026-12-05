@@ -8,6 +8,7 @@ Nyalakan **MySQL** dari XAMPP atau Laragon. Buka terminal di folder yang berisi 
 
 ```powershell
 cd shopease
+php spark migrate
 php spark serve
 ```
 
@@ -42,7 +43,7 @@ Jika PowerShell tidak mengenali `php`, gunakan terminal Laragon atau panggil PHP
    ```
 
 4. **Impor database untuk instalasi baru.** Di phpMyAdmin, buat database kosong bernama `db_shopease` dengan charset `utf8mb4`. Pilih database tersebut, buka tab **Import**, lalu pilih [ShopEase.sql](../hasil/ShopEase.sql). File ini sudah mencakup tabel, 15 produk, dan akun demo. Untuk proyek lokal yang databasenya sudah lengkap, langsung lanjut ke langkah 5.
-5. **Mulai aplikasi.** Jalankan `php spark serve` dari folder `shopease`. Buka [katalog](http://localhost:8080/catalog) untuk memeriksa produk dan [halaman masuk](http://localhost:8080/login) untuk mencoba akun demo.
+5. **Terapkan migrasi Week 11 dan mulai aplikasi.** Dari folder `shopease` versi Week 11, jalankan `php spark migrate`, lalu `php spark serve`. Migrasi menambahkan kolom kontak dan waktu perubahan akun. Buka [registrasi](http://localhost:8080/register) atau [halaman masuk](http://localhost:8080/login).
 
 ## Akun demo lokal
 
