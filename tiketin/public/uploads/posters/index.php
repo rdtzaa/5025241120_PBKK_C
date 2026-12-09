@@ -1,0 +1,2 @@
+<?php
+// Larang listing direktori

@@ -1,0 +1,8 @@
+# Direktori upload bukan tempat file executable (PRD 7.3)
+<FilesMatch "\.(php|phtml|php[0-9]|phar|cgi|pl|py|sh|exe)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes -ExecCGI
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
